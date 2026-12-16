@@ -31,14 +31,14 @@ void loop()
    if (j%2==0){ 
     for(int i=2;i<10;i++){ 
   digitalWrite(i,display[j][i-2]); 
- }delay(1000); 
+ }delay(500); 
  } 
  } 
  for(int j=0;j<10;j++){ 
    if (j%2==1){ 
     for(int i=2;i<10;i++){ 
   digitalWrite(i,display[j][i-2]); 
- }delay(1000); 
+ }delay(500); 
  } 
  } 
 } 
